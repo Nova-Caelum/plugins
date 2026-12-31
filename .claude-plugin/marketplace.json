@@ -10,6 +10,6 @@
     {"name": "super-novacaelum", "description": "Opt-in research extras for the team: documentation lookup, web research and a cloud browser, on your own keys.",
      "source": {"source": "git-subdir", "url": "https://github.com/Nova-Caelum/technical-cofounder.git", "path": "plugins/super-novacaelum", "sha": "0607e162c4016b095d23ef5cd2417460d35ff724"}},
     {"name": "hyperspace-engine", "description": "A working loop, a local task graph and a local verifier for Claude Code.",
-     "source": {"source": "url", "url": "https://github.com/Nova-Caelum/hyperspace-engine.git", "ref": "hyperspace-engine--v1.0.3", "sha": "45472d4260b65ecec1f194bdd044fba9880f42e4"}}
+     "source": {"source": "url", "url": "https://github.com/Nova-Caelum/hyperspace-engine.git", "ref": "hyperspace-engine--v1.0.4", "sha": "2e64f01ad3d9a124c847388ce9acee68c7c6579b"}}
   ]
 }
